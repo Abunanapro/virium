@@ -1,0 +1,10 @@
+{
+  "_fv": 73,
+  "_type": "command",
+  "definition": {
+    "commandName": "cure",
+    "type": "STANDARD",
+    "permissionLevel": "4",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"entity\"><field name=\"name\">target</field><field name=\"type\">entities</field><comment pinned=\"false\" h=\"104\" w=\"198\">Setting this argument to \"entities\" will allow the command to work with multiple entity selectors such as @a, @e and @p.</comment><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">Cure</field></block></statement></block></next></block></xml>"
+  }
+}

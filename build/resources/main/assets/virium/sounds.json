@@ -1,0 +1,19 @@
+{
+  "cough": {
+    "subtitle": "subtitles.cough",
+    "sounds": [
+      {
+        "name": "virium:cough",
+        "stream": false
+      }
+    ]
+  },
+  "slip": {
+    "sounds": [
+      {
+        "name": "virium:cartoon-slip-no-fall2",
+        "stream": false
+      }
+    ]
+  }
+}

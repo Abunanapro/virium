@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "virium:block/microscope"
+    }
+  }
+}

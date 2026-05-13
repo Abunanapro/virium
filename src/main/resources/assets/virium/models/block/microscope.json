@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "minecraft:block/stripped_spruce_log_top",
+    "up": "virium:block/microscopetop",
+    "north": "virium:block/sidemicroscope",
+    "east": "virium:block/sidemicroscope",
+    "south": "virium:block/sidemicroscope",
+    "west": "virium:block/sidemicroscope",
+    "particle": "minecraft:block/stripped_spruce_log_top"
+  },
+  "render_type": "solid"
+}

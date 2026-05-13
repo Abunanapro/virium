@@ -1,0 +1,1335 @@
+{
+  "mod_elements": [
+    {
+      "name": "Ill",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ill",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/IllMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Cmdrand",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cmdrand",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/CmdrandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Randillness",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "randillness",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/RandillnessCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "PrintIllness",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "print_illness",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/PrintIllnessProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CheckIllness",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "check_illness",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/CheckIllnessCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Sampler",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sampler",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/virium/models/item/sampler.json",
+          "src/main/java/net/mcreator/virium/item/SamplerItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SamplerRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sampler_rightclicked_on_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/SamplerRightclickedOnBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SamplerLivingEntityIsHitWithItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sampler_living_entity_is_hit_with_item",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/SamplerLivingEntityIsHitWithItemProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Handoscopeprocedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "handoscopeprocedure",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/HandoscopeprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Handoscope/texts"
+    },
+    {
+      "name": "Handoscope",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "handoscope",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/network/HandoscopeButtonMessage.java",
+          "src/main/java/net/mcreator/virium/client/gui/HandoscopeScreen.java",
+          "src/main/java/net/mcreator/virium/world/inventory/HandoscopeMenu.java"
+        ]
+      },
+      "path": "~/Handoscope"
+    },
+    {
+      "name": "HandMicroscopeRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hand_microscope_rightclicked",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/HandMicroscopeRightclickedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Handoscope"
+    },
+    {
+      "name": "HandMicroscope",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hand_microscope",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/virium/models/item/hand_microscope.json",
+          "src/main/java/net/mcreator/virium/item/inventory/HandMicroscopeInventoryCapability.java",
+          "src/main/java/net/mcreator/virium/item/HandMicroscopeItem.java"
+        ]
+      },
+      "path": "~/Handoscope"
+    },
+    {
+      "name": "Handoscopeproceduretype",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "handoscopeproceduretype",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/HandoscopeproceduretypeProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Handoscope/texts"
+    },
+    {
+      "name": "Renameprocedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "renameprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/RenameprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "guistate",
+            "type": "map"
+          }
+        ]
+      },
+      "path": "~/Handoscope"
+    },
+    {
+      "name": "TypeDesc",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "type_desc",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/TypeDescProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Handoscope/texts"
+    },
+    {
+      "name": "Renamecondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "renamecondition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/RenameconditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Handoscope"
+    },
+    {
+      "name": "OnUseProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_use_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnUseProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/contagion"
+    },
+    {
+      "name": "Cure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/CureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Cureill",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cureill",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/CureillCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "InfectCmd",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infect_cmd",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/InfectCmdProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Infect",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infect",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/InfectCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "OnTouch",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_touch",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnTouchProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/contagion"
+    },
+    {
+      "name": "OnTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/contagion"
+    },
+    {
+      "name": "Mask",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mask",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/virium/models/item/mask_helmet.json",
+          "src/main/java/net/mcreator/virium/item/MaskItem.java"
+        ]
+      },
+      "path": "~/Equipment"
+    },
+    {
+      "name": "Microscope",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "microscope",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/block/entity/MicroscopeBlockEntity.java",
+          "src/main/java/net/mcreator/virium/block/MicroscopeBlock.java",
+          "src/main/resources/assets/virium/blockstates/microscope.json",
+          "src/main/resources/data/virium/loot_tables/blocks/microscope.json",
+          "src/main/resources/assets/virium/models/item/microscope.json",
+          "src/main/resources/assets/virium/models/block/microscope.json"
+        ]
+      },
+      "path": "~/Microscope"
+    },
+    {
+      "name": "Microscopehud",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "microscopehud",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/client/gui/MicroscopehudScreen.java",
+          "src/main/java/net/mcreator/virium/network/MicroscopehudButtonMessage.java",
+          "src/main/java/net/mcreator/virium/world/inventory/MicroscopehudMenu.java"
+        ]
+      },
+      "path": "~/Microscope"
+    },
+    {
+      "name": "TransmNum",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transm_num",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/TransmNumProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Microscope/procedures"
+    },
+    {
+      "name": "Strnum",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "strnum",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/StrnumProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Microscope/procedures"
+    },
+    {
+      "name": "DurationNUM",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "duration_num",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/DurationNUMProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Microscope/procedures"
+    },
+    {
+      "name": "OnTickSthy",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_tick_sthy",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnTickSthyProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "ParalysisOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paralysis_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/ParalysisOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "Paralysis",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paralysis",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/ParalysisMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "LungFailureOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lung_failure_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/LungFailureOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "LungFailure",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lung_failure",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/LungFailureMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "Ongettingattacked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ongettingattacked",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OngettingattackedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "damagesource",
+            "type": "damagesource"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "amount",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "Miopia",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miopia",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/MiopiaMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "ShaderS",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shader_s",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/ShaderSProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "MiopiaEffectExpires",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miopia_effect_expires",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/MiopiaEffectExpiresProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "MiopiaEffectStartedapplied",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "miopia_effect_startedapplied",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/MiopiaEffectStartedappliedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "InvertedVision",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inverted_vision",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/InvertedVisionMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "Invertedstart",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "invertedstart",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/InvertedstartProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "Desaturated",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "desaturated",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/DesaturatedMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "DesaturatedSTART",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "desaturated_start",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/DesaturatedSTARTProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "BitVision",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bit_vision",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/BitVisionMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "BitSTART",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bit_start",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/BitSTARTProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "FlipVision",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flip_vision",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/FlipVisionMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "FlippVisionSTAART",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flipp_vision_staart",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/FlippVisionSTAARTProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "XPpickup",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "x_ppickup",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/XPpickupProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "OnBlockPlace",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_block_place",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnBlockPlaceProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "OnJump",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_jump",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnJumpProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "OnBonemeal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_bonemeal",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnBonemealProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "OnDeath",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_death",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnDeathProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "Sttit1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sttit_1",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/Sttit1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Microscope/procedures/Sth"
+    },
+    {
+      "name": "Sdesc1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sdesc_1",
+      "metadata": {
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/Sdesc1Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Microscope/procedures/Sth"
+    },
+    {
+      "name": "AsbestosisOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asbestosis_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/AsbestosisOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "Asbestosis",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asbestosis",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/potion/AsbestosisMobEffect.java"
+        ]
+      },
+      "path": "~/Syntoms/effects"
+    },
+    {
+      "name": "OnFall",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_fall",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/OnFallProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/Syntoms"
+    },
+    {
+      "name": "IllEffectApplyer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ill_effect_applyer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/IllEffectApplyerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/IllEffect"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "cough",
+      "files": [
+        "cough"
+      ],
+      "category": "neutral",
+      "subtitle": "coughing"
+    },
+    {
+      "name": "slip",
+      "files": [
+        "cartoon-slip-no-fall2"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:Microscope"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "gui.virium.microscopehud.label_s2": "S2",
+      "gui.virium.microscopehud.label_s3": "S3",
+      "effect.virium.paralysis": "Paralysis",
+      "gui.virium.microscopehud.label_s1": "S1",
+      "gui.virium.microscopehud.label_stats": "Virus Stats",
+      "effect.virium.bit_vision": "Bit Vision",
+      "gui.virium.microscopehud.label_symptoms": "Symptoms",
+      "gui.virium.microscopehud.label_s4": "S4",
+      "gui.virium.microscopehud.label_desc1": "desc1",
+      "gui.virium.handoscope.button_rename": "Rename",
+      "gui.virium.microscopehud.label_empty1": "%",
+      "gui.virium.microscopehud.label_empty": "%",
+      "effect.virium.desaturated": "Desaturated",
+      "effect.virium.inverted_vision": "InvertedVision",
+      "gui.virium.microscopehud.label_strength": "Strength",
+      "gui.virium.handoscope.label_transmisiontype": "transmisiontype",
+      "gui.virium.microscopehud.label_empty3": "-------------------",
+      "effect.virium.ill": "Ill",
+      "gui.virium.microscopehud.label_for_more_information_use_a_bette": "For more information get a better microscope",
+      "gui.virium.microscopehud.name": "",
+      "gui.virium.microscopehud.label_empty2": "%",
+      "item.virium.mask_helmet": "Face Mask",
+      "gui.virium.handoscope.label_type": "Type:",
+      "gui.virium.microscopehud.button_rename": "Rename",
+      "gui.virium.microscopehud.label_transmisability": "Transmissibility",
+      "block.virium.microscope": "Microscope",
+      "gui.virium.handoscope.name": "",
+      "subtitles.slip": "",
+      "subtitles.cough": "coughing",
+      "effect.virium.lung_failure": "Lung Failure",
+      "effect.virium.asbestosis": "Asbestosis",
+      "item.virium.sampler": "Sampler",
+      "effect.virium.miopia": "Miopia",
+      "item.virium.hand_microscope": "Hand Microscope",
+      "gui.virium.handoscope.label_for_more_information_use_a_bette": "For more information get a better microscope",
+      "gui.virium.microscopehud.label_length": "Length",
+      "gui.virium.handoscope.label_rename": "rename:",
+      "effect.virium.flip_vision": "Flip Vision",
+      "gui.virium.microscopehud.label_type": "Type:"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Handoscope",
+        "children": [
+          {
+            "name": "texts",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "contagion",
+        "children": []
+      },
+      {
+        "name": "Equipment",
+        "children": []
+      },
+      {
+        "name": "Syntoms",
+        "children": [
+          {
+            "name": "effects",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Microscope",
+        "children": [
+          {
+            "name": "procedures",
+            "children": [
+              {
+                "name": "Sth",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "IllEffect",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "virium",
+    "modName": "Virium",
+    "version": "1.0.0",
+    "author": "arnau, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "modElementsPackage": "net.mcreator.virium"
+  },
+  "mcreatorVersion": 202400452410
+}
