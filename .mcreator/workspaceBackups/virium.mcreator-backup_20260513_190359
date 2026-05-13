@@ -1178,9 +1178,74 @@
         ]
       },
       "path": "~/Syntoms"
+    },
+    {
+      "name": "IllEffectApplyer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ill_effect_applyer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/IllEffectApplyerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/IllEffect"
+    },
+    {
+      "name": "IllEffectExpires",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ill_effect_expires",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/IllEffectExpiresProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/IllEffect"
+    },
+    {
+      "name": "Imunity",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "imunity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/ImunityCommand.java"
+        ]
+      }
     }
   ],
-  "variable_elements": [],
+  "variable_elements": [
+    {
+      "name": "LastVirus",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
   "sound_elements": [
     {
       "name": "cough",
@@ -1290,6 +1355,10 @@
             ]
           }
         ]
+      },
+      {
+        "name": "IllEffect",
+        "children": []
       }
     ]
   },

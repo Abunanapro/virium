@@ -41,8 +41,7 @@ public class PrintIllnessProcedure {
 		temp = Math.floor(temp / 43);
 		s4 = temp % 43;
 		if (!world.isClientSide() && world.getServer() != null)
-			world.getServer().getPlayerList().broadcastSystemMessage(Component.literal(
-					(("NAME:" + IDN + " ") + "" + (contagio + "<-contagion type ") + (transmision + "<-transmision ") + (strenth + "<-strength ") + (duration + "<-duration ") + (s1 + "<-s1 ") + (s2 + "<-s2 ") + (s3 + "<-s3 ") + (s4 + "<-s4 "))),
-					false);
+			world.getServer().getPlayerList().broadcastSystemMessage(Component.literal((("NAME:" + IDN + " ") + "" + (contagio + "<-contagion type ") + (transmision + "<-transmision ") + (strenth + "<-strength ") + (duration + "<-duration ")
+					+ (s1 + "<-s1 ") + (s2 + "<-s2 ") + (s3 + "<-s3 ") + (s4 + "<-s4 ") + (" IDB:" + IDB))), false);
 	}
 }

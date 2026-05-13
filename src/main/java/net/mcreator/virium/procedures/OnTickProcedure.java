@@ -73,7 +73,8 @@ public class OnTickProcedure {
 						final Vec3 _center = new Vec3(x, y, z);
 						List<Entity> _entfound = world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(8 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList();
 						for (Entity entityiterator : _entfound) {
-							if (entityiterator.getPersistentData().getDouble("IDB") == 0) {
+							if (entityiterator.getPersistentData().getDouble("IDB") == 0
+									&& !((entityiterator instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.HEAD) : ItemStack.EMPTY).getItem() == ViriumModItems.MASK_HELMET.get())) {
 								if (Mth.nextInt(RandomSource.create(), 0, 100) <= transmision * 2) {
 									entityiterator.getPersistentData().putDouble("IDB", IDB);
 									entityiterator.getPersistentData().putDouble("IDS", IDS);

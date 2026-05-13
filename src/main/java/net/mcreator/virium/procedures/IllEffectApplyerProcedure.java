@@ -5,12 +5,10 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.event.entity.living.LivingEvent;
 
-import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffectInstance;
 
-import net.mcreator.virium.network.ViriumModVariables;
 import net.mcreator.virium.init.ViriumModMobEffects;
 
 import javax.annotation.Nullable;
@@ -21,14 +19,14 @@ import java.net.IDN;
 public class IllEffectApplyerProcedure {
 	@SubscribeEvent
 	public static void onEntityTick(LivingEvent.LivingTickEvent event) {
-		execute(event, event.getEntity().level(), event.getEntity());
+		execute(event, event.getEntity());
 	}
 
-	public static void execute(LevelAccessor world, Entity entity) {
-		execute(null, world, entity);
+	public static void execute(Entity entity) {
+		execute(null, entity);
 	}
 
-	private static void execute(@Nullable Event event, LevelAccessor world, Entity entity) {
+	private static void execute(@Nullable Event event, Entity entity) {
 		if (entity == null)
 			return;
 		String IDN = "";
@@ -54,10 +52,10 @@ public class IllEffectApplyerProcedure {
 			strenth = temp % 50;
 			temp = Math.floor(temp / 50);
 			duration = temp % 50;
-			if (IDB != 0 && IDB != ViriumModVariables.MapVariables.get(world).LastVirus) {
+			if (IDB != 0 && IDB != entity.getPersistentData().getDouble("LIDB") && IDS != entity.getPersistentData().getDouble("LIDS")) {
 				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-					_entity.addEffect(new MobEffectInstance(ViriumModMobEffects.ILL.get(), (int) ((duration / 49) * 18000 + 600), 0, true, false));
-			} else if (IDB == ViriumModVariables.MapVariables.get(world).LastVirus) {
+					_entity.addEffect(new MobEffectInstance(ViriumModMobEffects.ILL.get(), (int) ((duration / 49) * 10000 + 600), 0, true, false));
+			} else if (IDB == entity.getPersistentData().getDouble("LIDB") && IDS == entity.getPersistentData().getDouble("LIDS")) {
 				entity.getPersistentData().putDouble("IDB", 0);
 				entity.getPersistentData().putDouble("IDS", 0);
 				entity.getPersistentData().putString("IDN", "");

@@ -1193,10 +1193,6 @@
           {
             "name": "entity",
             "type": "entity"
-          },
-          {
-            "name": "world",
-            "type": "world"
           }
         ]
       },
@@ -1224,6 +1220,36 @@
         ]
       },
       "path": "~/IllEffect"
+    },
+    {
+      "name": "Imunity",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "imunity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/command/ImunityCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "ImunityPrinter",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "imunity_printer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/virium/procedures/ImunityPrinterProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [

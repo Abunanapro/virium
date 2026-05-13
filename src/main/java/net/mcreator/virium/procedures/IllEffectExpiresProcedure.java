@@ -28,6 +28,9 @@ public class IllEffectExpiresProcedure {
 		IDS = entity.getPersistentData().getDouble("IDS");
 		ViriumModVariables.MapVariables.get(world).LastVirus = entity.getPersistentData().getDouble("IDB");
 		ViriumModVariables.MapVariables.get(world).syncData(world);
+		entity.getPersistentData().putDouble("LIDB", (entity.getPersistentData().getDouble("IDB")));
+		entity.getPersistentData().putDouble("LIDS", (entity.getPersistentData().getDouble("IDS")));
+		entity.getPersistentData().putString("LIDN", (entity.getPersistentData().getString("IDN")));
 		entity.getPersistentData().putDouble("IDB", 0);
 		entity.getPersistentData().putDouble("IDS", 0);
 		entity.getPersistentData().putString("IDN", "");
